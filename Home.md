@@ -14,7 +14,7 @@ After reflection on the feedback from Director Solomon and additional research o
 * How the data could help identify sustainability problems, and opportunities to propose positive change.
 * An overview of the sustainability issue being explored, offering background on the problem, why it persists, the various stakeholders affected by the problem, and ethical issues presented by the problem.
 
-Find it [here](docs/CSC 315_MGT 385 Phase 2 Proposal.pdf "Proposal") 
+Find it [here](https://github.com/TCNJ-degoodj/cab-project-13/blob/main/docs/CSC 315_MGT 385 Phase 2 Proposal.pdf)
 
 ---
 ### Entity-Relationship Diagram
